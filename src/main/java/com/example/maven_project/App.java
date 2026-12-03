@@ -6,12 +6,7 @@ import java.util.*;
 public class App {
 
     // Predefined recharge plans
-    static class RechargePlan {
-        private int planId;
-        private int amount;
-        private String validity;
-        private String benefits;
-
+   
         RechargePlan(int planId, int amount, String validity, String benefits) {
             this.planId = planId;
             this.amount = amount;
